@@ -1,0 +1,13 @@
+{
+  "domain": "opencircuit",
+  "name": "OpenCircuit",
+  "codeowners": ["@KindOfNerdy"],
+  "config_flow": true,
+  "dependencies": ["recorder", "webhook"],
+  "after_dependencies": ["cloud"],
+  "documentation": "https://github.com/KindOfNerdy/ha-opencircuit",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/KindOfNerdy/ha-opencircuit/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

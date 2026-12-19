@@ -1,0 +1,85 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "OpenCircuit einrichten",
+        "description": "Home Assistant legt einen Webhook an, der den JSON-Export der iOS-App OpenCircuit empfängt. Fortfahren?"
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Bereits eingerichtet. Nur eine einzige Konfiguration möglich.",
+      "cloud_not_connected": "Nicht mit Home Assistant Cloud verbunden.",
+      "reconfigure_successful": "Die Neukonfiguration war erfolgreich"
+    },
+    "create_entry": {
+      "default": "Schick den OpenCircuit-Export per POST an diese URL:\n\n`{webhook_url}`\n\nSo richtest du den Kurzbefehl ein: {docs_url}"
+    }
+  },
+  "entity": {
+    "event": {
+      "sleep": {
+        "name": "Schlaf",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "woke_up": "Aufgewacht"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "heart_rate": {
+        "name": "Puls"
+      },
+      "hrv": {
+        "name": "Herzfrequenzvariabilität"
+      },
+      "spo2": {
+        "name": "Blutsauerstoff"
+      },
+      "respiratory_rate": {
+        "name": "Atemfrequenz"
+      },
+      "skin_temperature": {
+        "name": "Hauttemperatur"
+      },
+      "steps": {
+        "name": "Schritte"
+      },
+      "sleep_duration": {
+        "name": "Schlafdauer"
+      },
+      "deep_min": {
+        "name": "Tiefschlaf"
+      },
+      "light_min": {
+        "name": "Leichtschlaf"
+      },
+      "rem_min": {
+        "name": "REM-Schlaf"
+      },
+      "awake_min": {
+        "name": "Wachzeit"
+      },
+      "sleep_efficiency": {
+        "name": "Schlafeffizienz"
+      },
+      "sleep_score": {
+        "name": "Schlaf-Score"
+      },
+      "stress_score": {
+        "name": "Stress-Score"
+      },
+      "sleep_onset": {
+        "name": "Eingeschlafen"
+      },
+      "wake_time": {
+        "name": "Aufgewacht"
+      },
+      "last_export": {
+        "name": "Letzter Export"
+      }
+    }
+  }
+}

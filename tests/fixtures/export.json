@@ -1,0 +1,172 @@
+{
+ "schemaVersion": 3,
+ "exportedAt": "2026-01-02T06:00:00.000Z",
+ "meta": {
+  "schemaVersion": 3,
+  "exportedAt": "2026-01-02T07:00:00.000+01:00",
+  "appVersion": "1.0.7",
+  "appBuild": "114",
+  "ringModel": "RingConn",
+  "ringGeneration": "Gen 3",
+  "ringFirmware": "FR05.000",
+  "ringIdentifier": "TEST",
+  "timeZoneIdentifier": "Africa/Lagos",
+  "timeZoneOffsetSeconds": 3600,
+  "rangeStart": "2026-01-01T07:00:00.000+01:00",
+  "rangeEnd": "2026-01-02T07:00:00.000+01:00",
+  "deviceModel": "iPhone",
+  "osVersion": "27.2",
+  "timestampPolicy": "test"
+ },
+ "samples": [
+  {
+   "kind": "heartRate",
+   "start": "2026-01-01T22:10:00.000Z",
+   "end": "2026-01-01T22:10:00.000Z",
+   "value": 60
+  },
+  {
+   "kind": "heartRate",
+   "start": "2026-01-01T22:40:00.000Z",
+   "end": "2026-01-01T22:40:00.000Z",
+   "value": 56
+  },
+  {
+   "kind": "heartRate",
+   "start": "2026-01-01T23:05:00.000Z",
+   "end": "2026-01-01T23:05:00.000Z",
+   "value": 52
+  },
+  {
+   "kind": "heartRate",
+   "start": "2026-01-02T05:20:00.000Z",
+   "end": "2026-01-02T05:20:00.000Z",
+   "value": 58
+  },
+  {
+   "kind": "hrvSDNN",
+   "start": "2026-01-01T22:15:00.000Z",
+   "end": "2026-01-01T22:15:00.000Z",
+   "value": 50
+  },
+  {
+   "kind": "hrvSDNN",
+   "start": "2026-01-02T05:25:00.000Z",
+   "end": "2026-01-02T05:25:00.000Z",
+   "value": 70
+  },
+  {
+   "kind": "spo2",
+   "start": "2026-01-01T22:20:00.000Z",
+   "end": "2026-01-01T22:20:00.000Z",
+   "value": 0.97
+  },
+  {
+   "kind": "spo2",
+   "start": "2026-01-02T05:10:00.000Z",
+   "end": "2026-01-02T05:10:00.000Z",
+   "value": 0.95
+  },
+  {
+   "kind": "respiratoryRate",
+   "start": "2026-01-02T05:15:00.000Z",
+   "end": "2026-01-02T05:15:00.000Z",
+   "value": 14.5
+  },
+  {
+   "kind": "temperature",
+   "start": "2026-01-02T05:30:00.000Z",
+   "end": "2026-01-02T05:30:00.000Z",
+   "value": 35.0
+  },
+  {
+   "kind": "unknownKind",
+   "start": "2026-01-02T05:30:00.000Z",
+   "end": "2026-01-02T05:30:00.000Z",
+   "value": 1
+  }
+ ],
+ "daytimeTemperatures": [
+  {
+   "time": "2026-01-01T18:00:00.000Z",
+   "celsius": 34.0
+  }
+ ],
+ "daily": [
+  {
+   "day": "2026-01-01",
+   "steps": 8000
+  },
+  {
+   "day": "2026-01-02",
+   "steps": 300
+  }
+ ],
+ "stepSamples": [],
+ "naps": [],
+ "sleep": [
+  {
+   "night": "2026-01-02",
+   "asleepMin": 420,
+   "deepMin": 80,
+   "lightMin": 250,
+   "remMin": 90,
+   "awakeMin": 20,
+   "efficiency": 0.9,
+   "inBedStart": "2026-01-01T21:55:00.000Z",
+   "inBedEnd": "2026-01-02T05:35:00.000Z",
+   "skinTempC": 0,
+   "sleepScore": 85,
+   "stressScore": 0,
+   "feelScore": 0,
+   "hrDeep": 50,
+   "hrLight": 54,
+   "hrRem": 57,
+   "hrAwake": 0,
+   "movementLevels": [
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "sleepSessions": [
+  {
+   "sessionID": "session-0001",
+   "night": "2026-01-02",
+   "inBedStart": "2026-01-01T22:55:00.000+01:00",
+   "inBedEnd": "2026-01-02T06:35:00.000+01:00",
+   "sleepOnset": "2026-01-01T23:05:00.000+01:00",
+   "sleepWake": "2026-01-02T06:20:00.000+01:00",
+   "isManuallyEdited": false,
+   "summary": {
+    "night": "2026-01-02",
+    "asleepMin": 420,
+    "deepMin": 80,
+    "lightMin": 250,
+    "remMin": 90,
+    "awakeMin": 20,
+    "efficiency": 0.9,
+    "inBedStart": "2026-01-01T21:55:00.000Z",
+    "inBedEnd": "2026-01-02T05:35:00.000Z",
+    "skinTempC": 0,
+    "sleepScore": 85,
+    "stressScore": 0,
+    "feelScore": 0,
+    "hrDeep": 50,
+    "hrLight": 54,
+    "hrRem": 57,
+    "hrAwake": 0,
+    "movementLevels": [
+     0,
+     1,
+     0
+    ]
+   },
+   "hypnogram": []
+  }
+ ],
+ "units": {},
+ "notes": {},
+ "provenance": {}
+}

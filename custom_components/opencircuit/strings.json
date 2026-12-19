@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up OpenCircuit",
+        "description": "Home Assistant creates a webhook that receives the JSON export of the OpenCircuit iOS app. Continue?"
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "[%key:common::config_flow::abort::single_instance_allowed%]",
+      "cloud_not_connected": "[%key:common::config_flow::abort::cloud_not_connected%]",
+      "reconfigure_successful": "[%key:common::config_flow::abort::reconfigure_successful%]"
+    },
+    "create_entry": {
+      "default": "Send the OpenCircuit export to this URL with a POST request:\n\n`{webhook_url}`\n\nHow to set up the Shortcut: {docs_url}"
+    }
+  },
+  "entity": {
+    "event": {
+      "sleep": {
+        "name": "Sleep",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "woke_up": "Woke up"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "heart_rate": { "name": "Heart rate" },
+      "hrv": { "name": "Heart rate variability" },
+      "spo2": { "name": "Blood oxygen" },
+      "respiratory_rate": { "name": "Respiratory rate" },
+      "skin_temperature": { "name": "Skin temperature" },
+      "steps": { "name": "Steps" },
+      "sleep_duration": { "name": "Sleep duration" },
+      "deep_min": { "name": "Deep sleep" },
+      "light_min": { "name": "Light sleep" },
+      "rem_min": { "name": "REM sleep" },
+      "awake_min": { "name": "Awake time" },
+      "sleep_efficiency": { "name": "Sleep efficiency" },
+      "sleep_score": { "name": "Sleep score" },
+      "stress_score": { "name": "Stress score" },
+      "sleep_onset": { "name": "Fell asleep" },
+      "wake_time": { "name": "Woke up" },
+      "last_export": { "name": "Last export" }
+    }
+  }
+}

@@ -52,6 +52,10 @@ If you use the webhook away from home, the URL must be reachable from the intern
 - One ring per Home Assistant instance.
 - Removing the integration keeps the imported statistics. Delete them under *Developer tools › Statistics* if you want them gone.
 
+## Credits
+
+The integration icon is the OpenCircuit app icon from [perezjuanj/OpenCircuit](https://github.com/perezjuanj/OpenCircuit).
+
 ## Support
 
 Enjoying the integration? A ⭐ on GitHub helps others find it, or [buy me a coffee on Ko-fi](https://ko-fi.com/kindofnerdy) ☕

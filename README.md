@@ -36,12 +36,19 @@ At the end of the setup Home Assistant shows the webhook URL. Copy it.
 ## Set up the Shortcut
 
 1. Open **Shortcuts** on the iPhone and create a new shortcut.
-2. Add **Export Wearable Data** (OpenCircuit). Data: **New sleep sessions**, Format: **JSON**.
+2. Add **Export Wearable Data** (OpenCircuit). Data: **Last night**, Format: **JSON**.
 3. Add **Get Contents of URL**. URL: your webhook URL. Method: **POST**. Request Body: **File**, and pick the export from step 2.
-4. Run it once by hand to test. In Home Assistant the sensors fill up.
-5. Make it automatic: **Automation › Personal Automation**, pick a morning trigger and choose *Run Immediately*.
 
-The export only runs while the iPhone is unlocked. Pick a trigger where you are using the phone anyway, for example when you open an app you use every morning.
+Run it once by hand to test. In Home Assistant the sensors fill up.
+
+### Run it every morning
+
+The app only has the night after it has synced with the ring, and the export only runs while the iPhone is unlocked. Two personal automations (**Automation** tab, *Run Immediately*) cover both:
+
+1. **Sleep Focus turns off** → **Open App**: OpenCircuit. The app opens once you unlock the phone and syncs the night.
+2. **App is closed**: OpenCircuit → run the shortcut from above.
+
+The "woke up" event fires when this push arrives, so a few minutes after you first use the phone in the morning.
 
 If you use the webhook away from home, the URL must be reachable from the internet (external URL or Home Assistant Cloud).
 

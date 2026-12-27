@@ -60,6 +60,7 @@ def _minutes(key: str) -> OpenCircuitSensorDescription:
         key=key,
         device_class=SensorDeviceClass.DURATION,
         native_unit_of_measurement=UnitOfTime.MINUTES,
+        suggested_display_precision=0,
         value_fn=_night(key),
     )
 
@@ -112,6 +113,7 @@ SENSORS: tuple[OpenCircuitSensorDescription, ...] = (
         key="sleep_duration",
         device_class=SensorDeviceClass.DURATION,
         native_unit_of_measurement=UnitOfTime.MINUTES,
+        suggested_display_precision=0,
         value_fn=_night("asleep_min"),
         attrs_fn=_night_attrs,
     ),

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- The icon's license notice now ships with the integration (`brand/NOTICE`).
+
 ## 0.1.0
 
 - First release: receives the OpenCircuit JSON export through a webhook.

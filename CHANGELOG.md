@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- The icon's license notice moved from `brand/` to the integration folder (`NOTICE`).
+
 ## 0.1.1
 
 - The icon's license notice now ships with the integration (`brand/NOTICE`).

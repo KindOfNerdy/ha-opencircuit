@@ -19,17 +19,15 @@ The phone delivers data in batches, usually in the morning. That is why the hist
 
 ## Installation
 
-[![Add repository](https://my.home-assistant.io/badges/marketplace_repositories.svg)](https://my.home-assistant.io/redirect/marketplace_repositories/?url=https%3A%2F%2Fgithub.com%2FKindOfNerdy%2Fha-opencircuit)
+Search for **OpenCircuit** in HACS and install it, or use the button:
 
-1. Add `https://github.com/KindOfNerdy/ha-opencircuit` as a custom repository (button above).
-2. Install it:
+[![Install](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=KindOfNerdy&repository=ha-opencircuit&category=integration)
 
-   [![Install](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=KindOfNerdy&repository=ha-opencircuit&category=integration)
+On older versions with HACS: [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=KindOfNerdy&repository=ha-opencircuit&category=integration)
 
-   On older versions with HACS: [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=KindOfNerdy&repository=ha-opencircuit&category=integration)
-3. Restart Home Assistant and set up the integration:
+Then restart Home Assistant and set up the integration:
 
-   [![Set up integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=opencircuit)
+[![Set up integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=opencircuit)
 
 At the end of the setup Home Assistant shows the webhook URL. Copy it.
 
@@ -61,7 +59,7 @@ If you use the webhook away from home, the URL must be reachable from the intern
 
 ## Credits
 
-The integration icon is the OpenCircuit app icon from [perezjuanj/OpenCircuit](https://github.com/perezjuanj/OpenCircuit), used with permission. It is licensed under the PolyForm Noncommercial License 1.0.0, not the MIT License of this integration (see [NOTICE](custom_components/opencircuit/NOTICE)).
+The integration icon is the OpenCircuit app icon from [perezjuanj/OpenCircuit](https://github.com/perezjuanj/OpenCircuit), used with [permission](https://github.com/perezjuanj/OpenCircuit/discussions/377#discussioncomment-20886475). It is licensed under the PolyForm Noncommercial License 1.0.0, not the MIT License of this integration (see [NOTICE](custom_components/opencircuit/NOTICE)).
 
 ## Support
 

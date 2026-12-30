@@ -61,7 +61,7 @@ If you use the webhook away from home, the URL must be reachable from the intern
 
 ## Credits
 
-The integration icon is the OpenCircuit app icon from [perezjuanj/OpenCircuit](https://github.com/perezjuanj/OpenCircuit).
+The integration icon is the OpenCircuit app icon from [perezjuanj/OpenCircuit](https://github.com/perezjuanj/OpenCircuit), used with permission. It is licensed under the PolyForm Noncommercial License 1.0.0, not the MIT License of this integration (see [LICENSE](LICENSE)).
 
 ## Support
 
